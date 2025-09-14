@@ -1,0 +1,103 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.springBeans
+.sts4-cache
+
+# Build
+build/
+dist/
+out/
+bin/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database
+*.db
+*.sqlite
+*.h2.db
+data/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Application properties and YAML files
+application.properties
+application.yml
+
+# Exceptions - keep example files
+!src/main/resources/application.yml.example
+!src/main/resources/application.properties.example
+
+# MacOS
+.AppleDouble
+.LSOverride
+
+# Windows
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# Eclipse
+.classpath
+.project
+.metadata/
+
+# NetBeans
+nbproject/
+nbactions.xml
+
+# VS Code
+.vscode/
+
+# Temp files
+*.tmp
+*.temp
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Gradle (if used)
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Maven wrapper (keep it)
+mvnw
+mvnw.cmd
+!/.mvn/wrapper/maven-wrapper.jar

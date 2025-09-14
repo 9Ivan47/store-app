@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: store-app
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/store_app
+    username: your_username
+    password: your_password
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    show-sql: true
+
+  thymeleaf:
+    prefix: classpath:/templates/
+    suffix: .html
+    mode: HTML
+    cache: false
+
+server:
+  port: 8080
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+    enabled: true
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+
+external:
+  api:
+    url: https://fakestoreapi.com
+
+logging:
+  level:
+    com.example.storeapp: INFO
